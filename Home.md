@@ -22,6 +22,6 @@ Routes that return an HTML page that the user can interact with
 
 Site: 
 
-ToDoomList Features: 
+Pickr Features: 
 
 Scorecard: 
