@@ -1,7 +1,9 @@
 # MVP Feature List:
 
 ## 1. Home
-* Show header on top with search bar and login/sign up buttons if not logged in
+* Show header on top with search bar
+* If not logged in: Show login/sign up buttons in header
+* If logged in: Show upload button and link to profile
 * Add demo user button to header as well
 * Big Sign Up button in middle with background image if not logged in
 * Bonus: When logged in, shows activity feed of followed users
@@ -26,3 +28,7 @@
 * Also shows number of comments
 * Bonus: Show number of views and faves
 * Bonus: Add ability to fave, download picture
+
+## 6. Profile page
+* Show profile/user summary
+* Have sections to see pictures and albums belonging to user
