@@ -20,6 +20,4 @@ Routes that return an HTML page that the user can interact with
 
 Site: 
 
-Pickr Features: 
-
-Scorecard: 
+Scorecard: [Google Doc](https://docs.google.com/spreadsheets/d/1GEqigurmDpm3tLFPc7TzNIWHk4zr-AW9QpSfmG4D_JA/edit?usp=sharing)
