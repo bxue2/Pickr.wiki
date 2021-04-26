@@ -31,3 +31,9 @@
 ## 6. Profile page
 * Show profile/user summary
 * Have sections to see pictures and albums belonging to user
+
+## 7. Upload image page
+* Let users upload images
+
+## 8. Create album page
+* Let users create albums, add images to album
