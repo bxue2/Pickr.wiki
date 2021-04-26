@@ -19,7 +19,7 @@
 |-------------|-----------|-----------------------------|
 | id          | int       | primary key, auto-increment |
 | name        | varchar   | not null          |
-| description | string    | not null        |
+| description | string    |                   |
 | user_id     | int      | not null, foreign key                  |
 | createdAt  | timestamp | not null                    |
 | updatedAt  | timestamp | not null                    |
