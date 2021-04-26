@@ -6,9 +6,6 @@ Pickr, a Flickr clone, is a picture sharing website for users to upload their pi
 ## [Feature List](https://github.com/bxue2/Pickr/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
 
-## User Stories and Acceptance Criteria
-List of user stories for each feature and their respective acceptance criteria
-
 ## [Database Schema](https://github.com/bxue2/Pickr/wiki/Database-Schema)
 Schema of the PostgresQL database
 
