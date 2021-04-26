@@ -1,7 +1,7 @@
 ## **Database Schema**
 
 ***
-### **The Main tables**
+## **The Main tables**
 ***
 ### **User**
 | Column name     | Data type | Details                                |
@@ -46,7 +46,7 @@
 | name        | varchar    | not null, unique                     |
 ***
 ***
-### **Join Tables**
+## **Join Tables**
 ***
 ### Picture Tags
 ***
@@ -68,7 +68,7 @@
 
 
 ***
-### **Bonus Tables**
+## **Bonus Tables**
 ***
 ### Follows
 ***
