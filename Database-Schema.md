@@ -45,6 +45,18 @@
 | id          | int   | not null, primary key, auto-increment |
 | name        | varchar    | not null, unique                     |
 ***
+### Comments
+***
+| column name | data type | details                               |
+|-------------|-----------|---------------------------------------|
+| id          | int   | not null, primary key, auto-increment |
+| comment        | string    | not null                           |
+| picture_id   | int    | not null, foreign key                      |
+| user_id    | int         | not null, foreign key                 |
+| createdAt  | datetime  | not null                              |
+| updatedAt  | datetime  | not null                              |
+* `user_id` references `user table`
+* `picture_id` references `pictures table`
 ***
 ## **Join Tables**
 ***
