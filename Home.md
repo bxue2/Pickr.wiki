@@ -9,7 +9,7 @@ List of features needed for the minimum viable product, MVP
 ## User Stories and Acceptance Criteria
 List of user stories for each feature and their respective acceptance criteria
 
-## Database Schema
+## [Database Schema](https://github.com/bxue2/Pickr/wiki/Database-Schema)
 Schema of the PostgresQL database
 
 ## API Documentation
