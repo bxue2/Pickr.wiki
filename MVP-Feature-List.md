@@ -20,7 +20,7 @@
 * Can also search by tags
 
 ## 5. Picture/Album Page
-* Displays Picture
+* Displays Current Picture
 * If in an album, have left/right arrow buttons to move to new pictures
 * Below section displays user, name of picture, description, and tags
 * Below that there is a comment section where people can post comments showing username, comment, and time since commented
