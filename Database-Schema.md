@@ -104,7 +104,7 @@
 ***
 | column name | data type | details                               |
 |-------------|-----------|---------------------------------------|
-| sound_id   | int   | not null, foreign_key                    |
+| id   | int   | not null, foreign_key                    |
 | sound_url  | string   | not null                   |
 | user_id  | int   | not null, foreign_key                    |
 ***
