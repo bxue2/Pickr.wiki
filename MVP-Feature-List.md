@@ -5,7 +5,7 @@
 * If not logged in: Show login/sign up buttons in header
 * If logged in: Show upload button and link to profile
 * Add demo user button to header as well
-* Big Sign Up button in middle with background image if not logged in
+* Sign Up button in middle with background image if not logged in
 * Bonus: When logged in, shows activity feed of followed users
 
 ## 2. Log In Modal
