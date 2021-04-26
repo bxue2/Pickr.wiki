@@ -64,6 +64,7 @@
 ***
 | column name | data type | details                               |
 |-------------|-----------|---------------------------------------|
+| id   | int   | not null, primary key, auto-increment             |
 | picture_id   | int   | not null, foreign_key                    |
 | tag_id       | int   | not null, foreign_key                    |
 * `picture_id` references `Pictures table`
@@ -73,6 +74,7 @@
 ***
 | column name | data type | details                               |
 |-------------|-----------|---------------------------------------|
+| id   | int   | not null, primary key, auto-increment             |
 | album_id    | int   | not null, foreign_key                    |
 | picture_id   | int   | not null, foreign_key                    |
 | picture_order   | int   | not null                   |
@@ -87,6 +89,7 @@
 ***
 | column name | data type | details                               |
 |-------------|-----------|---------------------------------------|
+| id   | int   | not null, primary key, auto-increment             |
 | follower_id   | int   | not null, foreign_key                    |
 | following_id  | int   | not null, foreign_key                    |
 * `follower_id` and `following_id` reference `Users table`
@@ -95,6 +98,7 @@
 ***
 | column name | data type | details                               |
 |-------------|-----------|---------------------------------------|
+| id   | int   | not null, primary key, auto-increment             |
 | user_id   | int   | not null, foreign_key                    |
 | picture_id  | int   | not null, foreign_key                    |
 * `user_id` references `Users table`
@@ -112,5 +116,6 @@
 ***
 | column name | data type | details                               |
 |-------------|-----------|---------------------------------------|
+| id   | int   | not null, primary key, auto-increment             |
 | sound_id   | int   | not null, foreign_key                    |
 | picture_id  | int   | not null, foreign_key                    |
