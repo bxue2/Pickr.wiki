@@ -1,5 +1,4 @@
 # Welcome to the Pickr wiki!
-This example will be based off of Flickr.
 
 Pickr, a Flickr-inspired app, is a picture sharing website for users to upload their pictures and view the pictures of others.
 
