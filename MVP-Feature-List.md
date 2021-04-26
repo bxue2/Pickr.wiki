@@ -26,6 +26,7 @@
 * Below that there is a comment section where people can post comments showing username, comment, and time since commented
 * Also shows number of comments
 * Bonus: Play background music/sounds
+* Bonus: Add vertical layout for webcomics
 * Bonus: Show number of views and faves
 * Bonus: Add ability to fave, download picture
 
