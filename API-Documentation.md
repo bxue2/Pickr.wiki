@@ -76,4 +76,4 @@
 
 **Bonus: DELETE:**
 * A user can remove a comment.
-  + `DELETE /albums/:albumid`
+  + `DELETE /comments/:commentid`
