@@ -1,0 +1,28 @@
+# MVP Feature List:
+
+# 1. Home
+* Show header on top with search bar and login/sign up buttons if not logged in
+* Add demo user button to header as well
+* Big Sign Up button in middle with background image if not logged in
+* Bonus: When logged in, shows activity feed of followed users
+* Bonus: Sliding background images
+
+# 2. Log In Modal
+* Enter username/email and password into a form, with Login button
+
+# 3. Sign Up Page/Modal
+* Register an account with username, email, and matching password/confirm password fields
+* Show errors if an incorrect field is input
+
+# 4. Search Bar
+* Lets users search either by photo name or by user name
+* Can also search by tags
+
+#5. Picture/Album Page
+* Displays Picture
+* If in an album, have left/right arrow buttons to move to new pictures
+* Below section displays user, name of picture, description, and tags
+* Below that there is a comment section where people can post comments showing username, comment, and time since commented
+* Also shows number of comments
+* Bonus: Show number of views and faves
+* Bonus: Add ability to fave, download picture
