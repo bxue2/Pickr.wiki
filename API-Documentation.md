@@ -49,10 +49,31 @@
 * Gets album from db.
   + `GET /albums/:albumid`
 
-**Update Album:**
+**UPDATE:**
 * A user can rename/change description of album, change what pictures are in album + order.
   + `PATCH /albums/:albumid`
 
-**Delete:**
+**DELETE:**
 * A user can remove an album from their account.
+  + `DELETE /albums/:albumid`
+
+***
+## Comments
+***
+**C.R.U.D Operations:**
+
+**CREATE:**
+* Lets user add a comment to a picture
+  + `POST /comments`
+
+**READ:**
+* Gets comments from db.
+  + `GET /comments/:commentid`
+
+**Bonus: UPDATE:**
+* A user can edit their own comment.
+  + `PATCH /comments/:commentid`
+
+**Bonus: DELETE:**
+* A user can remove a comment.
   + `DELETE /albums/:albumid`
