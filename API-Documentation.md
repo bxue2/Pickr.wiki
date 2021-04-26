@@ -4,16 +4,16 @@
 ## User
 ***
 * **Sign up:** Create a new account.
-  + `POST /users` 
+  + `POST /api/users` 
 
 * **Login:** Lets a user login to an existing account.
-  + `POST /session`
+  + `POST /api/session`
 
 * **Logout:** Let's a user logout of their account.
-  + `DELETE /session` 
+  + `DELETE /api/session` 
 
 * **Restore Session:** Keeps user logged in to their account.
-  + `GET /session`
+  + `GET /api/session`
 ***
 ***
 ## Pictures
@@ -22,19 +22,19 @@
 
 **CREATE:**
 * Lets user upload new image, add to their account
-  + `POST /pictures`
+  + `POST /api/pictures`
 
 **READ:**
 * Gets picture from db.
-  + `GET /pictures/:pictureid`
+  + `GET /api/pictures/:pictureid`
 
 **Update:**
 * A user can rename/change description of picture
-  + `PATCH /pictures/:pictureid`
+  + `PATCH /api/pictures/:pictureid`
 
 **Delete:**
 * A user can remove a picture from the db.
-  + `DELETE /pictures/:pictureid`
+  + `DELETE /api/pictures/:pictureid`
 
 ***
 ## Albums
@@ -43,19 +43,19 @@
 
 **CREATE:**
 * Lets user create new album
-  + `POST /albums`
+  + `POST /api/albums`
 
 **READ:**
 * Gets album from db.
-  + `GET /albums/:albumid`
+  + `GET /api/albums/:albumid`
 
 **UPDATE:**
 * A user can rename/change description of album, change what pictures are in album + order.
-  + `PATCH /albums/:albumid`
+  + `PATCH /api/albums/:albumid`
 
 **DELETE:**
 * A user can remove an album from their account.
-  + `DELETE /albums/:albumid`
+  + `DELETE /api/albums/:albumid`
 
 ***
 ## Comments
@@ -64,16 +64,16 @@
 
 **CREATE:**
 * Lets user add a comment to a picture
-  + `POST /comments`
+  + `POST /api/comments`
 
 **READ:**
 * Gets comments from db.
-  + `GET /comments/:commentid`
+  + `GET /api/comments/:commentid`
 
 **Bonus: UPDATE:**
 * A user can edit their own comment.
-  + `PATCH /comments/:commentid`
+  + `PATCH /api/comments/:commentid`
 
 **Bonus: DELETE:**
 * A user can remove a comment.
-  + `DELETE /comments/:commentid`
+  + `DELETE /api/comments/:commentid`
