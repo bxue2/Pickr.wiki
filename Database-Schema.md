@@ -63,6 +63,7 @@
 |-------------|-----------|---------------------------------------|
 | album_id    | int   | not null, foreign_key                    |
 | picture_id   | int   | not null, foreign_key                    |
+| picture_order   | int   | not null                   |
 * `album_id` references `Albums table`
 * `picture_id` references `Pictures table`
 
