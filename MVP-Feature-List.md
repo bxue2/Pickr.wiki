@@ -7,7 +7,6 @@
 * Add demo user button to header as well
 * Big Sign Up button in middle with background image if not logged in
 * Bonus: When logged in, shows activity feed of followed users
-* Bonus: Sliding background images
 
 ## 2. Log In Modal
 * Enter username/email and password into a form, with Login button
