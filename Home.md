@@ -3,7 +3,7 @@ This example will be based off of Flickr.
 
 Pickr, a Flickr clone, is a picture sharing website for users to upload their pictures and view the pictures of others.
 
-## Feature List
+## [Feature List](https://github.com/bxue2/Pickr/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
 
 ## User Stories and Acceptance Criteria
