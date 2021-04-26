@@ -34,6 +34,8 @@
 
 ## 7. Upload image page
 * Let users upload images
+* Bonus: Attach sound clips to images
 
 ## 8. Create album page
 * Let users create albums, add images to album
+* Bonus: Add background music to albums
