@@ -1,6 +1,7 @@
 # Welcome to the Pickr wiki!
 
 Pickr, a Flickr-inspired app, is a picture sharing website for users to upload their pictures and view the pictures of others.
+Note: My stretch goals are to make it more conducive to webcomics and adding sounds/bgm, will see if that's out of scope or not.
 
 ## [Feature List](https://github.com/bxue2/Pickr/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
