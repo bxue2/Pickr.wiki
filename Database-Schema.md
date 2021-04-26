@@ -99,3 +99,17 @@
 | picture_id  | int   | not null, foreign_key                    |
 * `user_id` references `Users table`
 * `picture_id` references `Pictures table`
+***
+### Sounds
+***
+| column name | data type | details                               |
+|-------------|-----------|---------------------------------------|
+| sound_id   | int   | not null, foreign_key                    |
+| user_id  | int   | not null, foreign_key                    |
+***
+### Sound Picture Join table
+***
+| column name | data type | details                               |
+|-------------|-----------|---------------------------------------|
+| sound_id   | int   | not null, foreign_key                    |
+| picture_id  | int   | not null, foreign_key                    |
