@@ -11,33 +11,32 @@
 ## 2. Log In Modal
 * Enter username/email and password into a form, with Login button
 
-## 3. Sign Up Page/Modal
+## 3. Sign Up Modal
 * Register an account with username, email, and matching password/confirm password fields
 * Show errors if an incorrect field is input
 
 ## 4. Search Bar
-* Lets users search either by photo name or by user name
-* Can also search by tags
+* Lets users search either by photo name or by tag
 
 ## 5. Picture/Album Page
 * Displays Current Picture
-* If in an album, have left/right arrow buttons to move to new pictures
 * Below section displays user, name of picture, description, and tags
-* Below that there is a comment section where people can post comments showing username, comment, and time since commented
+* Below that there is a comment section where people can post comments showing username, comment, and comment time
 * Also shows number of comments
-* Bonus: Play background music/sounds
-* Bonus: Add vertical layout for webcomics
+* Bonus: If in an album, have left/right arrow buttons to move to new pictures
 * Bonus: Show number of views and faves
 * Bonus: Add ability to fave, download picture
 
 ## 6. Profile page
-* Show profile/user summary
 * Have sections to see pictures and albums belonging to user
 
 ## 7. Upload image page
 * Let users upload images
-* Bonus: Attach sound clips to images
+* Let users set tags/names/descriptions
 
 ## 8. Create album page
 * Let users create albums, add images to album
 * Bonus: Add background music to albums
+
+## 9. Album display page
+* Let users see pictures in album
